@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+cours/*.pdf
+cours/*.ipynb
+# Fichiers officiels IMDb : ne pas publier
+imdb/
+title.*.tsv*
+# Brut complet : publier la copie de brut_github/ à la place
+brut/films_*.jsonl
